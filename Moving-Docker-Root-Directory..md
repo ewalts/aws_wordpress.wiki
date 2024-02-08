@@ -2,6 +2,7 @@ I've created this page. Because every online recommendation I found, were for ol
 This works with Docker version 24.0.5.
 
 Here are the steps to relocate Docker's data root directory.
+
 Stop Docker service and socket
 ```
 systemctl stop docker.service

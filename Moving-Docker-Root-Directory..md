@@ -17,12 +17,12 @@ Modify the ExecStart line to include the path to your desired path.
 This should be a different mount point. 
 ```
 ExecStart=/usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
-ExecStart=/usr/bin/dockerd **--data-root={{ new_docker_path }}**  -H fd:// --containerd=/run/containerd/containerd.sock
+ExecStart=/usr/bin/dockerd --data-root=/new/lib/docker/path  -H fd:// --containerd=/run/containerd/containerd.sock
 ```
 Migrate all data from the original location to the new location.
 
 ```
-sudo rsync -aqxp /var/lib/docker/  {{ new_docker_path }}
+sudo rsync -aqxp /var/lib/docker/  /new/lib/docker/path
 ```
 Reload the system daemon and start docker.
 ```

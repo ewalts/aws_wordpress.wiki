@@ -1,5 +1,5 @@
-I've created this page. Because every online recommendation I found, were for older versions of Docker and would not work for me.
-This works with Docker version 24.0.5.
+I've created this page. Because the online recommendation I found, would not work for me. Older Docker versions perhaps.
+This worked well for me using Docker version 24.0.5.
 
 Here are the steps to relocate Docker's data root directory.
 

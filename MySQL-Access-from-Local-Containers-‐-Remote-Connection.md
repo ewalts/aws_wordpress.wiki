@@ -12,7 +12,7 @@ $MyXs= array(
 ```
 The order of this array matters. 
 ```
-$mysqli = new mysqli("localhost","my_user","my_password","my_db");
+$mysqli = new mysqli("DB_HOST","DB_USER","DB_PASS","DB_NAME");
 ```
 
 

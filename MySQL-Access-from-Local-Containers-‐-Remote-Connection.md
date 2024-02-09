@@ -37,8 +37,9 @@ To allow myUser from any host on the subnet 172.16.0.0/16.
 CREATE USER 'myUser'@'172.16.%' IDENTIFIED BY 'thisPassWord';
 CREATE USER 'myUser'@'172.16.0.0/255.255.0.0' IDENTIFIED BY 'thisPassWord';
 ```
+NOTE: This access is intended only for this one application. Any monitoring, reporting and backup processes, external to this application should have different access credentials. Depending on your compliance regulations, it may be necessary to include new user account creation in MySQL each time a new container, instance, etc. spins up.
 
-It is best when you can define the subnet to be used or even the address.  Not as useful with HA and Load balanced configurations.
+It is best when you can define the subnet to be used or even the address.  Not as useful with HA and Load balanced configurations. 
 ```
 networks:
   phpAppNet:

@@ -4,12 +4,14 @@ This requires configuring both sides to address the connection as such.
 The PHP mysqli_connect() function must specify the correct DB_HOST address.
 ```
 $MyXs= array(
-'DB_HOST' => '172.18.0.1',
-'DB_USER' => 'myUser',
-'DB_PASS' => 'thisPassWord',
-'DB_NAME' => 'my_structred_data'
+ '172.18.0.1',    // 'DB_HOST' 
+ 'myUser',        // 'DB_USER' 
+ 'thisPassWord',  // 'DB_PASS' 
+ 'my_data'        // 'DB_NAME' 
 );
+$mysqli = new mysqli($MyXs);
 ```
+
 The order of this array matters. 
 ```
 $mysqli = new mysqli("DB_HOST","DB_USER","DB_PASS","DB_NAME");

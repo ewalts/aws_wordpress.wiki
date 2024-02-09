@@ -34,7 +34,7 @@ CREATE USER 'myUser'@'%' IDENTIFIED BY 'thisPassWord';
 ```
 To allow myUser from any host on the subnet 172.16.0.0/16.
 ```
-CREATE USER 'myUser'@'172.16.%/16' IDENTIFIED BY 'thisPassWord';
+CREATE USER 'myUser'@'172.16.%' IDENTIFIED BY 'thisPassWord';
 CREATE USER 'myUser'@'172.16.0.0/255.255.0.0' IDENTIFIED BY 'thisPassWord';
 ```
 
